@@ -34,7 +34,7 @@ My personal URL shortener, shipped as one binary.\
 Turns a government building brief into concept drawings, quantities and a costed estimate. I worked on the document retrieval, evaluation and draft reports.\
 *Under the hood:* language models help read and review, but quantities and prices come from deterministic code, with sources attached.
 
-**[Video to PDF](https://github.com/Krish2005tech/CV_Project)** · Python, OpenCV\
+**[Video to PDF](https://github.com/Krish2005tech/Video-to-pdf)** · Python, OpenCV\
 Turns a handheld video of document pages into a clean, multi-page PDF.\
 *Under the hood:* frames are scored on sharpness, features, motion and alignment, so only the best ones get straightened, deblurred and cleaned of shadows.
 
