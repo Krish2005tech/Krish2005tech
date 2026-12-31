@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="398" height="48" viewBox="0 0 398 48" role="img" aria-label="Contributions">
+<style>@media (prefers-reduced-motion:reduce){.pkt{display:none}}</style>
+<g stroke="#22d3ee" stroke-width="3" fill="none"><path d="M10 34 L32 14"/></g><circle cx="10" cy="34" r="6" fill="#22d3ee"/><circle cx="32" cy="14" r="6" fill="#22d3ee"/>
+<text x="52" y="35" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="31" font-weight="800" fill="#f4f7fa" textLength="198" lengthAdjust="spacingAndGlyphs">Contributions</text>
+<path d="M268 25 H388" stroke="#345063" stroke-width="2"/><circle cx="388" cy="25" r="5" fill="#345063"/>
+<circle class="pkt" r="4" fill="#22d3ee"><animateMotion dur="3s" repeatCount="indefinite" path="M268 25 H388"/></circle></svg>

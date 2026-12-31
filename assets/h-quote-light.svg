@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="48" viewBox="0 0 450 48" role="img" aria-label="Random dev quote">
+<style>@media (prefers-reduced-motion:reduce){.pkt{display:none}}</style>
+<g stroke="#0b7fa5" stroke-width="3" fill="none"><path d="M10 34 L32 14"/></g><circle cx="10" cy="34" r="6" fill="#0b7fa5"/><circle cx="32" cy="14" r="6" fill="#0b7fa5"/>
+<text x="52" y="35" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="31" font-weight="800" fill="#12202c" textLength="250" lengthAdjust="spacingAndGlyphs">Random dev quote</text>
+<path d="M320 25 H440" stroke="#a9bfce" stroke-width="2"/><circle cx="440" cy="25" r="5" fill="#a9bfce"/>
+<circle class="pkt" r="4" fill="#0b7fa5"><animateMotion dur="3s" repeatCount="indefinite" path="M320 25 H440"/></circle></svg>

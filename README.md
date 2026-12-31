@@ -1,4 +1,4 @@
-### Krish Teckchandani
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Krish Teckchandani"></picture>
 
 I like software that has to work across unreliable connections: tunnels, peer-to-peer transfers, phones syncing with no internet.
 
@@ -8,9 +8,9 @@ Final-year CSE at IIT Jodhpur. In summer 2026 I interned at **Google**, working 
 
 ---
 
-### Selected projects
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-projects-dark.svg"><img src="assets/h-projects-light.svg" alt="Selected projects"></picture>
 
-**Systems and networking**
+#### Systems and networking
 
 **[burrow](https://github.com/Krish2005tech/burrow)** · Go\
 A self-hosted ngrok: gives a port on your laptop a public HTTPS address.\
@@ -28,7 +28,7 @@ Encrypted file sharing between browsers. I worked on the servers, peer discovery
 My personal URL shortener, shipped as one binary.\
 *Under the hood:* the React pages are embedded in the Go binary, and clicks are queued and written to SQLite in batches.
 
-**AI and computer vision**
+#### AI and computer vision
 
 **[TendorWorks](https://github.com/Krish2005tech/TendorWorks)** · Python, FastAPI, LangGraph · team of 2\
 Turns a government building brief into concept drawings, quantities and a costed estimate. I worked on the document retrieval, evaluation and draft reports.\
@@ -46,9 +46,11 @@ A chatbot that answers questions about academic regulations for IITJ.\
 Recognises hand-drawn sketches. I worked on the drawing tool, the prediction API and the KNN models.\
 *Under the hood:* classical image features and a range of models, from KNN and SVM to CNNs, compared on the same problem.
 
+Working on something interesting in systems or networking? [I'd like to hear about it](mailto:krish2005tech@gmail.com).
+
 ---
 
-### Tech stack
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-stack-dark.svg"><img src="assets/h-stack-light.svg" alt="Tech stack"></picture>
 
 **Languages**
 
@@ -139,15 +141,13 @@ Recognises hand-drawn sketches. I worked on the drawing tool, the prediction API
 
 ---
 
-Working on something interesting in systems or networking? [I'd like to hear about it](mailto:krish2005tech@gmail.com).
-
-### Contributions
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-contributions-dark.svg"><img src="assets/h-contributions-light.svg" alt="Contributions"></picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Krish2005tech/Krish2005tech/output/github-snake-dark.svg">
   <img src="https://raw.githubusercontent.com/Krish2005tech/Krish2005tech/output/github-snake.svg" width="100%" alt="A snake eating my GitHub contribution graph">
 </picture>
 
-### Random dev quote
+### <picture><source media="(prefers-color-scheme: dark)" srcset="assets/h-quote-dark.svg"><img src="assets/h-quote-light.svg" alt="Random dev quote"></picture>
 
 ![Random dev quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
